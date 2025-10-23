@@ -1,0 +1,14 @@
+*_pic/
+pic/
+data/
+tmp.txt
+*.exe
+*.png
+*.PNG
+*.jpg
+__pycache__
+*.dll
+*.docx
+*.md
+*.log
+*.pcapng
